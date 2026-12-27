@@ -5,3 +5,4 @@ __pycache__/
 data/*.sqlite
 evals/results.json
 .env
+data/twiggy_genie.sqlite.bak
